@@ -266,3 +266,10 @@ Weblish viewport redraws are rendered through integrity-locked
 captures at most 64 quiet 80-by-40 viewports, preserving backspace/cursor
 corrections before full host-key parsing. Console text is not treated as an
 append-only log, and rendered viewports remain private query material.
+
+## License
+
+`Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+- Primary license: [Apache-2.0](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Cloud Neutral Infra original works and modifications only while preserving upstream/third-party notices).
